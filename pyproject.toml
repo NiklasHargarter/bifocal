@@ -1,0 +1,15 @@
+[project]
+name = "bifocal"
+version = "0.1.0"
+description = "BIFOCAL: bi-scanner z-stack dataset and baseline for single-shot WSI autofocus."
+requires-python = ">=3.12"
+dependencies = [
+    "albumentations",
+    "imagecodecs",
+    "numpy",
+    "opencv-python-headless",
+    "pandas",
+    "tifffile",
+    "timm",
+    "torch",
+]

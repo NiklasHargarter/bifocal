@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+cache/
+*.pt
+# per-fold predictions are in code.zip on Zenodo and regenerable with train.py
+runs/*/
