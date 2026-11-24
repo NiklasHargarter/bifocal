@@ -3,7 +3,7 @@
 Code for BIFOCAL, the bi-scanner z-stack dataset for single-shot autofocus (regressing the signed focus offset from one
 image): data loader, focus labels and baseline. The dataset itself (20 slides, each scanned as 40× z-stacks on a
 Hamamatsu NanoZoomer S60v2 and an Olympus VS200), its files, labels and split are described in its README.
-The dataset is at [10.5281/zenodo.24499370](https://doi.org/10.5281/zenodo.24499370).
+The dataset is at [10.5281/zenodo.24499370](https://doi.org/10.5281/zenodo.24499370), the code at https://github.com/NiklasHargarter/bifocal.
 
 ## Code
 
